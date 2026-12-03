@@ -1,0 +1,10 @@
+name: ThornsRod
+version: 1.0.0
+main: de.thornsrod.ThornsRod
+api-version: "1.21"
+description: Fishing rod that toggles thorns damage on the player you aim at.
+commands:
+  thornsrod:
+    description: Get the Thorns Rod
+    usage: /thornsrod rod
+    aliases: [thorns]
